@@ -4248,7 +4248,7 @@
         <Condition>новое</Condition>
         <MemorySize>256 ГБ</MemorySize>
         <AdType>Товар приобретен на продажу</AdType>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>496127545</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4446,7 +4446,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1640714561</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4596,7 +4596,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1640726593</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4746,7 +4746,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1640736641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5346,7 +5346,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1642060329</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5446,7 +5446,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1642061641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5547,56 +5547,7 @@
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
       </Ad>
-<Ad>
-        <Id>1645611985</Id>
-        <DateBegin>2023-03-01</DateBegin>
-        <DateEnd>2033-03-31</DateEnd>
-        <ListingFee>Package</ListingFee>
-        <AdStatus>Free</AdStatus>
-        
-        <ManagerName>Тимофей</ManagerName>
-        <ContactPhone>+73422140020</ContactPhone>
-        <Address>Россия, Пермь, улица Н. Островского 52, ЖК Премьер</Address>
-        <GoodsType>iPhone</GoodsType>
-        <AdType>Товар приобретен на продажу</AdType>
-        <Category>Телефоны</Category>
-        <Title>iPhone 17 256 ГБ White</Title>
-        <Description><![CDATA[<p>Купите оригинальный iPhone 17 256 Gb White в iPoint</p>
-<p>Гарантия 1 год на все новые iPhone! ✅</p>
-<p>⭐️ Работаем для Вас в Перми с 2008 года</p>
-<p>🙌🏼 Знаем о технике Apple абсолютно всё и с радостью поделимся знаниями</p>
-<p>📦 Прямые поставки техники из Дубая и Гонконга дают Вам возможность купить технику по лучшей стоимости </p>
-<p>😊 Перенесем все данные с Вашего старого устройства на новое, во время переноса предложим Вам вкусный чай или кофе</p>
-<p> </p>
-<p> Оформите быструю доставку по городу</p>
-<p> Получите скидку сдав своё устройство Apple по программе Trade In </p>
-<p> Купите в рассрочку или в кредит, оплатите наличными или по банковской карте </p>
-<p> Зарегистрируйтесь в нашей программе лояльности и получайте до 3% кешбека на все покупки </p>
-<p> </p>
-<p>✅ Напишите нам сейчас в личные сообщения или позвоните, ответим быстро и дадим классное предложение по цене</p>
-<p> </p>
-<p>📍Заходите в гости: ул. Николая Островского 52 (ЖК Премьер, напротив ТРК Семья)</p>
-<p>Наши двери открыты для Вас ежедневно с 10:00 до 22:00</p>
-<p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
-<p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
-<p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>76990</Price>
-        
-        <Model>iPhone 17</Model>
-        <Images>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/6737/2532809297/17_White.jpeg"/>
-        </Images>
-        <MemorySize>256 ГБ</MemorySize>
-        <Color>белый</Color>
-        <Vendor>Apple</Vendor>
-        <Category>Телефоны</Category>
-        
-        <RamSize>8 ГБ</RamSize>
-        
-        <Condition>новое</Condition>
-        <AdType>Товар приобретен на продажу</AdType>
-        <SimConfig>SIM + eSIM</SimConfig>
-      </Ad>
+
 <Ad>
         <Id>1645612097</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5647,56 +5598,7 @@
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
       </Ad>
-<Ad>
-        <Id>1645612665</Id>
-        <DateBegin>2023-03-01</DateBegin>
-        <DateEnd>2033-03-31</DateEnd>
-        <ListingFee>Package</ListingFee>
-        <AdStatus>Free</AdStatus>
-        
-        <ManagerName>Тимофей</ManagerName>
-        <ContactPhone>+73422140020</ContactPhone>
-        <Address>Россия, Пермь, улица Н. Островского 52, ЖК Премьер</Address>
-        <GoodsType>iPhone</GoodsType>
-        <AdType>Товар приобретен на продажу</AdType>
-        <Category>Телефоны</Category>
-        <Title>iPhone 17 256 ГБ Mist Blue</Title>
-        <Description><![CDATA[<p>Купите оригинальный iPhone 17 256 Gb Mist Blue в iPoint</p>
-<p>Гарантия 1 год на все новые iPhone! ✅</p>
-<p>⭐️ Работаем для Вас в Перми с 2008 года</p>
-<p>🙌🏼 Знаем о технике Apple абсолютно всё и с радостью поделимся знаниями</p>
-<p>📦 Прямые поставки техники из Дубая и Гонконга дают Вам возможность купить технику по лучшей стоимости </p>
-<p>😊 Перенесем все данные с Вашего старого устройства на новое, во время переноса предложим Вам вкусный чай или кофе</p>
-<p> </p>
-<p> Оформите быструю доставку по городу</p>
-<p> Получите скидку сдав своё устройство Apple по программе Trade In </p>
-<p> Купите в рассрочку или в кредит, оплатите наличными или по банковской карте </p>
-<p> Зарегистрируйтесь в нашей программе лояльности и получайте до 3% кешбека на все покупки </p>
-<p> </p>
-<p>✅ Напишите нам сейчас в личные сообщения или позвоните, ответим быстро и дадим классное предложение по цене</p>
-<p> </p>
-<p>📍Заходите в гости: ул. Николая Островского 52 (ЖК Премьер, напротив ТРК Семья)</p>
-<p>Наши двери открыты для Вас ежедневно с 10:00 до 22:00</p>
-<p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
-<p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
-<p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>76990</Price>
-        
-        <Model>iPhone 17</Model>
-        <Images>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/721/2532827857/17_Mist_Blue.jpeg"/>
-        </Images>
-        <MemorySize>256 ГБ</MemorySize>
-        <Color>голубой</Color>
-        <Vendor>Apple</Vendor>
-        <Category>Телефоны</Category>
-        
-        <RamSize>8 ГБ</RamSize>
-        
-        <Condition>новое</Condition>
-        <AdType>Товар приобретен на продажу</AdType>
-        <SimConfig>SIM + eSIM</SimConfig>
-      </Ad>
+
 <Ad>
         <Id>1645612873</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5746,7 +5648,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1645613473</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5896,7 +5798,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2993635</Revalidate></Ad>
+      <Revalidate>2993641</Revalidate></Ad>
 <Ad>
         <Id>1645614297</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5947,56 +5849,7 @@
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
       </Ad>
-<Ad>
-        <Id>1645614545</Id>
-        <DateBegin>2023-03-01</DateBegin>
-        <DateEnd>2033-03-31</DateEnd>
-        <ListingFee>Package</ListingFee>
-        <AdStatus>Free</AdStatus>
-        
-        <ManagerName>Тимофей</ManagerName>
-        <ContactPhone>+73422140020</ContactPhone>
-        <Address>Россия, Пермь, улица Н. Островского 52, ЖК Премьер</Address>
-        <GoodsType>iPhone</GoodsType>
-        <AdType>Товар приобретен на продажу</AdType>
-        <Category>Телефоны</Category>
-        <Title>iPhone 17 256 ГБ Black (e-sim)</Title>
-        <Description><![CDATA[<p>Купите оригинальный iPhone 17 256 Gb Black (e-sim) в iPoint</p>
-<p>Гарантия 1 год на все новые iPhone! ✅</p>
-<p>⭐️ Работаем для Вас в Перми с 2008 года</p>
-<p>🙌🏼 Знаем о технике Apple абсолютно всё и с радостью поделимся знаниями</p>
-<p>📦 Прямые поставки техники из Дубая и Гонконга дают Вам возможность купить технику по лучшей стоимости </p>
-<p>😊 Перенесем все данные с Вашего старого устройства на новое, во время переноса предложим Вам вкусный чай или кофе</p>
-<p> </p>
-<p> Оформите быструю доставку по городу</p>
-<p> Получите скидку сдав своё устройство Apple по программе Trade In </p>
-<p> Купите в рассрочку или в кредит, оплатите наличными или по банковской карте </p>
-<p> Зарегистрируйтесь в нашей программе лояльности и получайте до 3% кешбека на все покупки </p>
-<p> </p>
-<p>✅ Напишите нам сейчас в личные сообщения или позвоните, ответим быстро и дадим классное предложение по цене</p>
-<p> </p>
-<p>📍Заходите в гости: ул. Николая Островского 52 (ЖК Премьер, напротив ТРК Семья)</p>
-<p>Наши двери открыты для Вас ежедневно с 10:00 до 22:00</p>
-<p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
-<p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
-<p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>77490</Price>
-        
-        <Model>iPhone 17</Model>
-        <Images>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/6697/2532858409/17_Black.jpeg"/>
-        </Images>
-        <MemorySize>256 ГБ</MemorySize>
-        <Color>черный</Color>
-        <Vendor>Apple</Vendor>
-        <Category>Телефоны</Category>
-        
-        <RamSize>8 ГБ</RamSize>
-        
-        <Condition>новое</Condition>
-        <AdType>Товар приобретен на продажу</AdType>
-        <SimConfig>Только eSIM</SimConfig>
-      </Ad>
+
 <Ad>
         <Id>1645615825</Id>
         <DateBegin>2023-03-01</DateBegin>
