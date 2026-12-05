@@ -1983,7 +1983,7 @@
 <p>Арт. V4QCY</p>]]></Description>
         <Price>37990</Price>
         
-        <Model>iPhone 11 Pro Max</Model>
+        <Model>iPad 11 (2025)</Model>
         <Images>
           <Image url="https://cdn.insales-shop.ru/images/products/1/553/3459326505/IMG_4505.jpeg"/>
           <Image url="https://cdn.insales-shop.ru/images/products/1/617/3459326569/IMG_4506.jpeg"/>
@@ -2007,7 +2007,7 @@
         <ScreenCondition>Без дефектов</ScreenCondition>
         <CaseCondition>Без дефектов</CaseCondition>
         <Akb>98</Akb>
-      </Ad>
+      <RamSize>6</RamSize></Ad>
 
       <Ad>
         <Id>1962266441</Id>
@@ -4165,7 +4165,7 @@
         <Condition>новое</Condition>
         <MemorySize>256 ГБ</MemorySize>
         <AdType>Товар приобретен на продажу</AdType>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>496127545</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4363,7 +4363,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1640714561</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4513,7 +4513,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1640726593</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4663,7 +4663,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1640736641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5263,7 +5263,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1642060329</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5363,7 +5363,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1642061641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5565,7 +5565,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1645613473</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5715,7 +5715,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994121</Revalidate></Ad>
+      <Revalidate>2994123</Revalidate></Ad>
 <Ad>
         <Id>1645614297</Id>
         <DateBegin>2023-03-01</DateBegin>
