@@ -2400,6 +2400,54 @@
         <CaseFlaws>Без дефектов</CaseFlaws>
       <ScreenCondition>Без дефектов</ScreenCondition><CaseCondition>Без дефектов</CaseCondition><Devicework>Включается</Devicework><GoodsSubType>Смарт-часы</GoodsSubType></Ad>
 
+      <Ad>
+        <Id>1964354417</Id>
+        <DateBegin>2023-03-01</DateBegin>
+        <DateEnd>2033-03-31</DateEnd>
+        <ListingFee>Package</ListingFee>
+        <AdStatus>Free</AdStatus>
+        
+        <ManagerName>Тимофей</ManagerName>
+        <ContactPhone>+73422140020</ContactPhone>
+        <Address>Россия, Пермь, улица Н. Островского 52, ЖК Премьер</Address>
+        <GoodsType>iPhone</GoodsType>
+        <AdType>Товар приобретен на продажу</AdType>
+        <Category>Телефоны</Category>
+        <Title>iPhone 14 Pro Max 128Gb Space Black бу</Title>
+        <Description><![CDATA[<p>iPhone 14 Pro Max 128Gb Space Black бу</p>
+<p>✅Хорошее состояние, дисплей с глубокими царапинами боковые грани со следами эксплуатации, технически исправен<br>✅Комплект: коробка + устройство<br>✅Аккумулятор 100%🔋Заменён в нашем СЦ<br>✅Гарантия 180 дней</p>
+<p>🔥 Более 100 единиц проверенной бу техники всегда в наличии</p>
+<p>👍🏼 Гарантия лучшей стоимости</p>
+<p>💰Возможна покупка в кредит и по банковской карте</p>
+<p>🔄 Сдайте своё старое устройство по программе TRADE IN и получите скидку до 70%</p>
+<p>⬇️ Сделаем скидку на предложение конкурента</p>
+<p>🥇Работаем для Вас с 2008 года и дорожим своей репутацией</p>
+<p>☝🏼Вся Б/У техника является ОРИГИНАЛЬНОЙ, проверена по чек-листу из 27 пунктов</p>
+<p>Арт. 14515</p>]]></Description>
+        <Price>35990</Price>
+        
+        <Model>iPhone 14 Pro Max</Model>
+        <Images>
+          <Image url="https://cdn.insales-shop.ru/images/products/1/545/3455664673/IMG_4301.jpeg"/>
+          <Image url="https://cdn.insales-shop.ru/images/products/1/553/3455664681/IMG_4302.jpeg"/>
+          <Image url="https://cdn.insales-shop.ru/images/products/1/561/3455664689/IMG_4303.jpeg"/>
+          <Image url="https://cdn.insales-shop.ru/images/products/1/569/3455664697/IMG_4304.jpeg"/>
+          <Image url="https://cdn.insales-shop.ru/images/products/1/593/3455664721/IMG_4306.jpeg"/>
+        </Images>
+        <MemorySize>128 ГБ</MemorySize>
+        <Color>черный</Color>
+        <Vendor>Apple</Vendor>
+        <Category>Телефоны</Category>
+        
+        <RamSize>6 ГБ</RamSize>
+        
+        <Condition>отличное</Condition>
+        <AdType>Товар приобретен на продажу</AdType>
+        <Case_Condition>Без дефектов</Case_Condition>
+        <Screen_Condition>1–2 мелкие царапины</Screen_Condition>
+        <Akb>100</Akb>
+      <ScreenCondition>1–2 мелкие царапины</ScreenCondition><CaseCondition>Без дефектов</CaseCondition><Devicework>Включается</Devicework></Ad>
+
 
 <Ad>
         <Id>426999241</Id>
@@ -4063,7 +4111,7 @@
         <Condition>новое</Condition>
         <MemorySize>256 ГБ</MemorySize>
         <AdType>Товар приобретен на продажу</AdType>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>496127545</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4261,7 +4309,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1640714561</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4411,7 +4459,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1640726593</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4561,7 +4609,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1640736641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5161,7 +5209,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1642060329</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5261,7 +5309,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1642061641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5463,7 +5511,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1645613473</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5613,7 +5661,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2994997</Revalidate></Ad>
+      <Revalidate>2995003</Revalidate></Ad>
 <Ad>
         <Id>1645614297</Id>
         <DateBegin>2023-03-01</DateBegin>
