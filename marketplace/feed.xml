@@ -721,59 +721,6 @@
       <GoodsSubType>Смарт-часы</GoodsSubType></Ad>
 
       <Ad>
-        <Id>1917926041</Id>
-        <DateBegin>2023-03-01</DateBegin>
-        <DateEnd>2033-03-31</DateEnd>
-        <ListingFee>Package</ListingFee>
-        <AdStatus>Free</AdStatus>
-        
-        <ManagerName>Тимофей</ManagerName>
-        <ContactPhone>+73422140020</ContactPhone>
-        <Address>Россия, Пермь, улица Н. Островского 52, ЖК Премьер</Address>
-        <GoodsType>Планшеты</GoodsType>
-        <AdType>Товар приобретен на продажу</AdType>
-        <Category>Планшеты и электронные книги</Category>
-        <Title>Apple iPad 9 (2021) 64Gb WiFi Space Gray бу</Title>
-        <Description><![CDATA[<p>iPad 9 (2021) 64 ГБ WiFi Серый космос бу</p>
-<p>✅Отличное состояние, технически исправен<br>✅Аккумулятор 88%<br>✅Комплект: устройство<br>✅Гарантия 180 дней</p>
-<p>🔥 Более 100 единиц проверенной бу техники всегда в наличии</p>
-<p>👍🏼 Гарантия лучшей стоимости</p>
-<p>💰Возможна покупка в кредит и по банковской карте</p>
-<p>🔄 Сдайте своё старое устройство по программе TRADE IN и получите скидку до 70%</p>
-<p>🥇Работаем для Вас с 2008 года и дорожим своей репутацией</p>
-<p>☝🏼Вся Б/У техника является ОРИГИНАЛЬНОЙ, проверена по чек-листу из 27 пунктов</p>
-<p>Арт. tvm23</p>]]></Description>
-        <Price>18990</Price>
-        
-        <Model>iPad (9-го поколения) (2021)</Model>
-        <Images>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/5825/3472414401/IMG_4647.jpeg"/>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/5833/3472414409/IMG_4648.jpeg"/>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/5841/3472414417/IMG_4649.jpeg"/>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/5849/3472414425/IMG_4650.jpeg"/>
-          <Image url="https://cdn.insales-shop.ru/images/products/1/5857/3472414433/IMG_4651.jpeg"/>
-        </Images>
-        <MemorySize>64</MemorySize>
-        <Color>Серый</Color>
-        <Vendor>Apple</Vendor>
-        <Category>Планшеты и электронные книги</Category>
-        
-        <RamSize>3</RamSize>
-        
-        <Condition>Б/у</Condition>
-        <AdType>Товар приобретен на продажу</AdType>
-        <ProductsType>Планшет</ProductsType>
-        <Brand>Apple</Brand>
-        <SimSlot>Нет</SimSlot>
-        <Case_Condition>Без дефектов</Case_Condition>
-        <Screen_Condition>Без дефектов</Screen_Condition>
-        <Devicework>Включается</Devicework>
-        <ScreenCondition>Без дефектов</ScreenCondition>
-        <CaseCondition>Без дефектов</CaseCondition>
-        <Akb>88</Akb>
-      </Ad>
-
-      <Ad>
         <Id>1919111033</Id>
         <DateBegin>2023-03-01</DateBegin>
         <DateEnd>2033-03-31</DateEnd>
@@ -4250,7 +4197,7 @@
 <p>Наши двери открыты для Вас ежедневно с 10:00 до 22:00</p>
 <p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
 <p>*цены на всю технику указаны со скидкой за наличный расчёт</p>]]></Description>
-        <Price>66490</Price>
+        <Price>68490</Price>
         
         <Model>iPhone 16</Model>
         <Images>
@@ -4565,7 +4512,7 @@
         <Condition>новое</Condition>
         <MemorySize>256 ГБ</MemorySize>
         <AdType>Товар приобретен на продажу</AdType>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>496127545</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4763,7 +4710,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1640714561</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -4847,7 +4794,7 @@
 <p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
 <p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
 <p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>103990</Price>
+        <Price>104490</Price>
         
         <Model>iPhone 17 Pro</Model>
         <Images>
@@ -4913,7 +4860,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1640726593</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5063,7 +5010,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1640736641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5663,7 +5610,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1642060329</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5763,7 +5710,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1642061641</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -5965,7 +5912,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>SIM + eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1645613473</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -6115,7 +6062,7 @@
         <Condition>новое</Condition>
         <AdType>Товар приобретен на продажу</AdType>
         <SimConfig>Только eSIM</SimConfig>
-      <Revalidate>2995819</Revalidate></Ad>
+      <Revalidate>2995831</Revalidate></Ad>
 <Ad>
         <Id>1645614297</Id>
         <DateBegin>2023-03-01</DateBegin>
@@ -6670,7 +6617,7 @@
 <p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
 <p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
 <p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>122490</Price>
+        <Price>123490</Price>
         
         <Model>iPhone 18 Pro</Model>
         <Images>
@@ -7970,7 +7917,7 @@
 <p><br><br>🌐 Еще больше классных предложений на сайте ipointperm</p>
 <p>*цены на всю технику указаны со скидкой за наличный расчёт</p>
 <p>*90% товаров, представленных на витрине Авито имеются в наличии, если какого-то товара нет сегодня - доставим в течение двух дней</p>]]></Description>
-        <Price>142990</Price>
+        <Price>143490</Price>
         
         <Model>iPhone 18 Pro Max</Model>
         <Images>
